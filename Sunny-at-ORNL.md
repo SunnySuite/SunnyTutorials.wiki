@@ -1,1 +1,11 @@
-* GLMakie on clusters?
+# GLMakie on clusters?
+
+On Slack users channel, it was discussed that we need to launch Julia with:
+
+```
+vglrun julia
+```
+
+# Scaling of anisotropy
+
+Daniel observed a factor of 2 difference between anisotropy strength in traditional linear spin wave calculations (as in SpinW) vs. SU(N) formalism. It appears that the SU(N) formalism is more correct, and an effective renormalization factor is necessary to make the SpinW result correct.
