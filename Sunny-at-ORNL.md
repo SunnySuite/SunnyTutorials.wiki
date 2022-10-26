@@ -1,6 +1,6 @@
 # GLMakie on clusters?
 
-On Slack users channel, it was discussed that we need to launch Julia with:
+On Slack users channel, William Godoy suggested that this can be resolved if one launches Julia with:
 
 ```
 vglrun julia
